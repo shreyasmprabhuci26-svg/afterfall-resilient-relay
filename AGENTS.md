@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Interactive crisis prototypes keep demo state in the browser and isolate deterministic network simulation logic in `src/lib` for direct tests.
